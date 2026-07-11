@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barangay Carmen — Official Website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="index.html">
+      <span class="logo-mark">
+        <img src="image/carmen.jpg" alt="Barangay Carmen Logo">
+      </span>
+      <span>Barangay Carmen
+        <small>Official Digital Portal</small>
+      </span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="officials.html">Officials</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="services.html">Services</a>
+      <div class="nav-more" id="navMore">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle">
+          More <span class="caret">▾</span>
+        </button>
+        <div class="nav-dropdown">
+          <a href="#announcements">📢 Announcements</a>
+          <a href="festivals.html">🎉 Festivals &amp; Events</a>
+          <a href="health.html">🩺 Health Center</a>
+          <a href="faq.html">❓ FAQ</a>
+        </div>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> Official Barangay Website</div>
+      <h1 class="headline">Rooted in Community,<span class="accent">Growing Together —</span>Barangay Carmen</h1>
+      <p class="hero-sub">Catch up on announcements and connect with your neighbors — all in one place, built for every resident of our barangay.</p>
+      <div class="hero-actions">
+        <a href="#announcements" class="btn btn-primary">📢 View Announcements</a>
+        <a href="about.html" class="btn btn-ghost">Learn More</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img src="image/hero.webp" alt="Barangay Carmen community">
+      <div class="visual-tag"><span class="ico">🌿</span> Barangay Carmen</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="announcements">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="margin:0 auto 16px;width:fit-content;"><span class="dot"></span> Stay in the loop</div>
+      <h2>Latest Announcements</h2>
+      <p>Assemblies, health drives, advisories, and community notices — updated as they happen.</p>
+    </div>
+
+    <div class="announce-toolbar">
+      <div class="announce-filters" id="announceFilters">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="event">Events</button>
+        <button class="filter-chip" data-filter="health">Health</button>
+        <button class="filter-chip" data-filter="advisory">Advisories</button>
+        <button class="filter-chip" data-filter="notice">Notices</button>
+      </div>
+    </div>
+
+    <div class="announce-list" id="announceList">
+
+      <div class="announce-card" data-category="event">
+        <div class="a-date"><div class="day">18</div><div class="month">Jul</div></div>
+        <div class="a-body">
+          <span class="a-tag event">Event</span>
+          <h4>Barangay Assembly &amp; General Meeting</h4>
+          <p>All household heads are invited to the quarterly assembly at the Barangay Hall, 2:00 PM. Agenda includes budget updates and the peace and order report.</p>
+          <p class="a-extra" id="detail-assembly" hidden>Venue: Barangay Hall Session Hall. Please bring your Barangay ID. Light snacks will be served. For concerns, contact the Barangay Secretary at 0917-894-3881.</p>
+        </div>
+        <button type="button" class="a-more" data-target="detail-assembly">Details →</button>
+      </div>
+
+      <div class="announce-card" data-category="health">
+        <div class="a-date"><div class="day">22</div><div class="month">Jul</div></div>
+        <div class="a-body">
+          <span class="a-tag health">Health</span>
+          <h4>Free Anti-Rabies &amp; Vaccination Drive</h4>
+          <p>The Barangay Health Center will hold a free vaccination day for pets and a flu shot drive for senior citizens, 8:00 AM to 4:00 PM.</p>
+          <p class="a-extra" id="detail-vaccination" hidden>Venue: Barangay Health Center grounds. Pet owners are asked to bring pets on a leash or in a carrier. Senior citizens should bring their Senior Citizen ID for the flu shot line.</p>
+        </div>
+        <button type="button" class="a-more" data-target="detail-vaccination">Details →</button>
+      </div>
+
+      <div class="announce-card" data-category="advisory">
+        <div class="a-date"><div class="day">10</div><div class="month">Jul</div></div>
+        <div class="a-body">
+          <span class="a-tag advisory">Advisory</span>
+          <h4>Water Interruption Notice</h4>
+          <p>Scheduled maintenance will affect water supply along Mabolo Street from 9:00 PM to 5:00 AM. Residents are advised to store water in advance.</p>
+          <p class="a-extra" id="detail-water" hidden>Affected area: Mabolo Street and nearby purok roads. Please store enough water for cooking, drinking, and hygiene before 9:00 PM. For updates, watch this page or the barangay Facebook page.</p>
+        </div>
+        <button type="button" class="a-more" data-target="detail-water">Details →</button>
+      </div>
+
+      <div class="announce-card" data-category="notice">
+        <div class="a-date"><div class="day">05</div><div class="month">Jul</div></div>
+        <div class="a-body">
+          <span class="a-tag notice">Notice</span>
+          <h4>Barangay ID and Clearance Renewal</h4>
+          <p>Renewal of Barangay IDs and clearances is now open at the Barangay Hall, Monday to Friday, 8:00 AM to 5:00 PM. Bring one valid government ID.</p>
+          <p class="a-extra" id="detail-idrenewal" hidden>Requirements: one valid government ID and proof of residency. Processing fee is ₱50 for clearance, free for senior citizens and PWDs. Walk-ins are welcome; no appointment needed. See the full <a href="services.html">Services</a> page for other document requests.</p>
+        </div>
+        <button type="button" class="a-more" data-target="detail-idrenewal">Details →</button>
+      </div>
+
+      <div class="announce-card" data-category="event">
+        <div class="a-date"><div class="day">28</div><div class="month">Jun</div></div>
+        <div class="a-body">
+          <span class="a-tag event">Event</span>
+          <h4>Clean-Up Drive and Tree Planting</h4>
+          <p>Join fellow residents for a community clean-up and tree planting activity at the riverside park. Meet-up is at 6:30 AM near the covered court.</p>
+          <p class="a-extra" id="detail-cleanup" hidden>Meet-up point: covered court near the riverside park. Please wear comfortable clothes and closed shoes. Gloves and seedlings will be provided by the barangay.</p>
+        </div>
+        <button type="button" class="a-more" data-target="detail-cleanup">Details →</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow" style="margin:0 auto 16px;width:fit-content;"><span class="dot"></span> What we offer</div>
+      <h2>Everything your barangay office does, now online</h2>
+      <p>From community updates to knowing your local leaders, Barangay Carmen keeps residents informed and connected.</p>
+    </div>
+    <div class="cards2">
+      <div class="service-card">
+        <div class="ico-box">📢</div>
+        <h3>Announcements</h3>
+        <p>Stay updated on barangay assemblies, health drives, and community programs as they happen.</p>
+        <a href="#announcements">See updates →</a>
+      </div>
+      <div class="service-card">
+        <div class="ico-box">🏛️</div>
+        <h3>Meet Your Officials</h3>
+        <p>Know your Barangay Captain, Council, and SK officials — and how to reach them directly.</p>
+        <a href="officials.html">View officials →</a>
+      </div>
+    </div>
+  </div>
+</section> 
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark">🌿</span> Barangay Carmen</div>
+        <p>The official digital portal of Barangay Carmen — serving our residents with transparency, accessibility, and community pride.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Explore</h5>
+        <a href="about.html">About the Barangay</a>
+        <a href="officials.html">Officials</a>
+        <a href="attractions.html">Attractions</a>
+        <a href="services.html">Services</a>
+      </div>
+      <div class="foot-col">
+        <h5>More</h5>
+        <a href="#announcements">Announcements</a>
+        <a href="festivals.html">Festivals &amp; Events</a>
+        <a href="health.html">Health Center</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <a href="#">Mabolo Street, Cagayan de Oro City, 9000 Misamis Oriental</a>
+        <a href="#">0917-894-3881 | 0906-950-5385</a>
+        <a href="#">brgycarmenph@gmail.com</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Barangay Carmen. All rights reserved.</div>
+      <div class="social">
+        <a href="https://facebook.com/BarangayCarmenOfficial" target="_blank" rel="noopener" aria-label="Facebook">f</a><a href="mailto:brgycarmenph@gmail.com" aria-label="Email">✉</a><a href="tel:+639178943881" aria-label="Call">☎</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('mobile-open');
+    menuToggle.setAttribute('aria-expanded', isOpen);
+    menuToggle.textContent = isOpen ? '✕' : '☰';
+  });
+
+  // "More" dropdown toggle
+  const navMore = document.getElementById('navMore');
+  const navMoreToggle = document.getElementById('navMoreToggle');
+  if (navMore && navMoreToggle) {
+    navMoreToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
+      navMore.classList.toggle('open');
+    });
+    document.addEventListener('click', (e) => {
+      if (!navMore.contains(e.target)) {
+        navMore.classList.remove('open');
+      }
+    });
+  }
+
+  // Announcements — expand "Details" in place instead of routing to unrelated pages
+  const detailButtons = document.querySelectorAll('.announce-card .a-more');
+  detailButtons.forEach(btn => {
+    const targetId = btn.dataset.target;
+    if (!targetId) return;
+    const detailEl = document.getElementById(targetId);
+    if (!detailEl) return;
+    btn.addEventListener('click', () => {
+      const isHidden = detailEl.hasAttribute('hidden');
+      if (isHidden) {
+        detailEl.removeAttribute('hidden');
+        btn.textContent = 'Hide ▲';
+      } else {
+        detailEl.setAttribute('hidden', '');
+        btn.textContent = 'Details →';
+      }
+    });
+  });
+
+  // Announcements filter
+  const filterChips = document.querySelectorAll('#announceFilters .filter-chip');
+  const announceCards = document.querySelectorAll('#announceList .announce-card');
+  filterChips.forEach(chip => {
+    chip.addEventListener('click', () => {
+      filterChips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      const filter = chip.dataset.filter;
+      announceCards.forEach(card => {
+        const show = filter === 'all' || card.dataset.category === filter;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
